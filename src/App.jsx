@@ -4,7 +4,7 @@ import HomePage from "./pages/home";
 import AboutPage from "./pages/about";
 import NotFound from "./pages/notfound";
 import Header from "./components/Header";
-import CoinDetailsPage from "./pages/CoinDetailsPage";
+import CoinDetailsPage from "./pages/coinDetailsPage";
 
 
 const API_URL = import.meta.env.VITE_COINS_API_URL;
